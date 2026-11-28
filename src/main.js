@@ -1,5 +1,12 @@
-import { createApp } from 'vue'
-// import './style.css' // native styles disabled — demo is styled solely by the remote AutoCSS stylesheets (see index.html)
-import App from './App.vue'
+import 'bootstrap/dist/css/bootstrap.min.css'
+import './assets/main.css'
 
-createApp(App).mount('app-container')
+import { createApp } from 'vue'
+import App from './App.vue'
+import router from './router'
+
+const app = createApp(App)
+
+app.use(router)
+
+app.mount('#app')
